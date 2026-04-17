@@ -1,2 +1,35 @@
-# practicing-RAG
-A deep dive into Retrieval-Augmented Generation (RAG). Documenting experiments with different embedding models and retrieval strategies to minimize LLM hallucinations.
+# RAG 
+This is my learning journey of RAG systems
+
+## Requirements 
+- python 3.10 or later
+
+#### Install python using Miniconda
+#### Windows
+1) Download and install MiniConda from [here](https://docs.anaconda.com/free/miniconda/#quick-command-line-install)
+2) Create a new environment using the following command:
+```bash
+conda create -n rag_env python=3.10
+```
+3) Activate the environment:
+```bash
+conda activate rag_env
+```
+
+#### Linux (Development Environment)
+1) Download the Miniconda installer script:
+```bash
+wget [https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh](https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh)
+```
+2) Run the installer:
+```bash
+bash Miniconda3-latest-Linux-x86_64.sh
+```
+3) Create a new environment (Python 3.10 is recommended):
+```bash
+conda create -n rag_env python=3.10 -y
+```
+4) Activate the environment:
+```bash
+conda activate rag_env
+```
